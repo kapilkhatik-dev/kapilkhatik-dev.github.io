@@ -21,6 +21,7 @@ strong { color: var(--heading); font-weight: 550; }
 .identity h1, .profile-name { color: var(--heading); font-size: clamp(36px, 3.55vw, 49px); line-height: 1.14; font-weight: 700; letter-spacing: -.045em; }
 .profile-role { margin-top: 13px; font-size: 21px; line-height: 1.45; color: #d4deec; font-weight: 500; letter-spacing: -.02em; }
 .profile-summary { margin-top: 20px; max-width: 285px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.profile-experience { margin-top: 14px; max-width: 285px; color: var(--accent); font-size: 14px; line-height: 1.7; }
 .section-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 48px; }
 .section-nav a { display: inline-flex; align-items: center; gap: 16px; min-height: 25px; text-transform: uppercase; font-size: 11px; font-weight: 650; letter-spacing: .15em; color: var(--muted); }
 .nav-rule { width: 30px; height: 1px; background: #70829a; transition: width .16s ease, background .16s ease; }
@@ -64,6 +65,18 @@ strong { color: var(--heading); font-weight: 550; }
 .project-index { color: var(--accent); font: 11px ui-monospace, SFMono-Regular, Consolas, monospace; margin-bottom: 8px; }
 .project-type { margin-bottom: 5px; color: var(--muted); text-transform: uppercase; font-size: 9px; line-height: 1.8; letter-spacing: .1em; }
 .record-body > p:not(.project-type, .company-name, .record-location) { font-size: 14px; line-height: 1.8; margin-top: 10px; }
+.project-case-study { display: grid; gap: 15px; margin-top: 15px; }
+.project-case-study dt { color: var(--heading); font-size: 14px; line-height: 1.6; font-weight: 550; margin-bottom: 3px; }
+.project-case-study dd { color: var(--body); font-size: 16px; line-height: 1.75; }
+.project-ownership { color: var(--muted); }
+.record-body .recognition { color: var(--accent); font-size: 14px; }
+.project-benchmark { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.project-benchmark h4 { font-size: 16px; font-weight: 550; }
+.project-benchmark table { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 14px; text-align: left; }
+.project-benchmark caption { padding-bottom: 10px; text-align: left; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.project-benchmark th, .project-benchmark td { padding: 9px 8px 9px 0; border-bottom: 1px solid var(--rule); }
+.project-benchmark th { font-weight: 550; color: var(--heading); }
+.project-benchmark p { margin-top: 12px; font-size: 14px; line-height: 1.75; color: var(--muted); }
 .arrow { display: inline-block; font-size: .9em; margin-left: 3px; color: var(--accent); transition: transform .18s ease; }
 a:focus-visible .arrow { transform: translate(2px, -2px); }
 .project-links { display: flex; flex-wrap: wrap; align-items: center; gap: 13px 20px; margin-top: 16px; }
