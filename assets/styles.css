@@ -21,9 +21,12 @@ strong { color: var(--heading); font-weight: 550; }
 .identity h1, .profile-name { color: var(--heading); font-size: clamp(36px, 3.55vw, 49px); line-height: 1.14; font-weight: 700; letter-spacing: -.045em; }
 .profile-role { margin-top: 13px; font-size: 21px; line-height: 1.45; color: #d4deec; font-weight: 500; letter-spacing: -.02em; }
 .profile-summary { margin-top: 20px; max-width: 285px; color: var(--muted); font-size: 16px; line-height: 1.7; }
-.cv-download { display: inline-flex; align-items: center; gap: 9px; margin-top: 22px; padding: 8px 13px; border: 1px solid #466071; border-radius: 5px; color: var(--heading); font-size: 14px; line-height: 1.7; }
-.cv-download:hover { border-color: var(--accent); background: #14363c; }
-.cv-download svg { flex: none; }
+.cv-download { display: inline-flex; align-items: center; gap: 13px; min-height: 68px; width: min(260px, 100%); margin-top: 30px; padding: 12px 16px; border: 1px solid #344b61; border-radius: 9px; background: #14223680; color: var(--heading); transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease; }
+.cv-download:hover, .cv-download:focus-visible { color: var(--heading); border-color: var(--accent); background: #17303c; box-shadow: 0 8px 25px -18px #72e0c960; }
+.cv-download-icon { display: grid; place-items: center; flex: none; width: 36px; height: 40px; border-radius: 6px; background: #1b3943; color: var(--accent); }
+.cv-download-copy { display: grid; gap: 2px; }
+.cv-download-label { font-size: 15px; line-height: 1.4; font-weight: 600; }
+.cv-download-meta { color: var(--muted); font-size: 12px; line-height: 1.5; }
 .about-copy strong { font-weight: 650; }
 .section-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 48px; }
 .section-nav a { display: inline-flex; align-items: center; gap: 16px; min-height: 25px; text-transform: uppercase; font-size: 11px; font-weight: 650; letter-spacing: .15em; color: var(--muted); }
@@ -122,6 +125,8 @@ a:focus-visible .arrow { transform: translate(2px, -2px); }
 .contact-section { padding-bottom: 66px; }
 .contact-section > p { font-size: 14px; margin-bottom: 18px; }
 .email-link { display: inline-block; font-size: clamp(16px, 1.7vw, 22px); color: var(--heading); font-weight: 500; overflow-wrap: anywhere; letter-spacing: -.02em; }
+.phone-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 10px; color: var(--heading); font-size: 16px; }
+.phone-link svg { color: var(--accent); flex: none; }
 .copy-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; min-height: 35px; margin-top: 8px; }
 .copy-email { color: var(--muted); background: transparent; border: 1px solid var(--rule); padding: 3px 9px; font-size: 10px; border-radius: 3px; cursor: pointer; }
 .copy-email:hover { color: var(--accent); border-color: var(--accent); }
@@ -184,6 +189,7 @@ a:focus-visible .arrow { transform: translate(2px, -2px); }
   .nav-rule { display: none; }
   .section-nav a[aria-current="location"] { color: var(--accent); }
   .profile-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 22px; }
+  .cv-download { margin-top: 24px; }
   .social-links { gap: 18px; }
   .location { margin-top: 0; font-size: 11px; }
   .content-panel { padding-top: 0; }
@@ -201,6 +207,7 @@ a:focus-visible .arrow { transform: translate(2px, -2px); }
   .profile-summary { font-size: 14px; max-width: 290px; }
   .section-nav { gap: 9px 20px; margin-top: 24px; }
   .section-nav a { font-size: 10px; letter-spacing: .12em; }
+  .cv-download { width: auto; min-width: 210px; padding: 11px 15px; }
   .profile-bottom { gap: 10px; }
   .social-links a { min-height: 35px; }
   .section-heading { margin-bottom: 23px; }
@@ -242,7 +249,7 @@ a:focus-visible .arrow { transform: translate(2px, -2px); }
   .page-shell { width: 100%; display: block; }
   .profile-panel { position: static; margin: 0; padding: 0 0 25px; }
   .content-panel { padding: 0; }
-  .section-nav, .social-links, .copy-row, .skip-link, .site-footer a { display: none; }
+  .section-nav, .social-links, .copy-row, .skip-link, .site-footer a, .cv-download { display: none; }
   .profile-bottom { margin-top: 5px; }
   .section { padding-bottom: 28px; }
   .section-heading { margin-bottom: 15px; }
