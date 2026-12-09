@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Kapil Khatik</title>
+<script>
+const paths = {"/": "/", "/index.html": "/", "/download-cv": "/cv/", "/download-cv/": "/cv/", "/download-cv/index.html": "/cv/", "/assets/Kapil_Khatik_Applied_AI_Engineer_CV.pdf": "/assets/Kapil_Khatik_Applied_AI_Engineer_CV.pdf", "/assets/Kapil_Khatik_Forward_Deployed_AI_Engineer_CV.pdf": "/assets/Kapil_Khatik_Applied_AI_Engineer_CV.pdf"};
+if (Object.hasOwn(paths, location.pathname)) {
+  const next = new URL(paths[location.pathname], "https://kapilkhatik.com");
+  next.search = location.search;
+  next.hash = location.hash;
+  location.replace(next.href);
+}
+</script>
+
+</head>
+<body>
+<main>
+<h1>Page not found</h1>
+<p><a href="https://kapilkhatik.com/">Open Kapil Khatik’s portfolio</a></p>
+<p><a href="https://kapilkhatik.com/cv/">View the CV</a></p>
+</main>
+</body>
+</html>
